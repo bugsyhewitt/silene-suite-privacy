@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clock — Privacy Policy (Silene Suite)</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; color: #181a2e; background: #f2f1fa;
+    max-width: 760px; margin-inline: auto;
+  }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .sub { color: #5c6088; margin-top: 0; }
+  .badge {
+    display:inline-block; margin:.75rem 0 1.25rem; padding:.4rem .8rem; border-radius:999px;
+    background:#e6e7fa; color:#4a51c9; font-weight:600; font-size:.95rem;
+  }
+  a { color:#5b62d6; }
+  footer { margin-top:2.5rem; color:#5c6088; font-size:.9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color:#e8e9f5; background:#0d0e1a; }
+    .sub, footer { color:#9b9fc4; }
+    .badge { background:#242850; color:#a7addf; }
+    a { color:#8b93f5; }
+  }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Clock — Alarms, timers, stopwatch and world clock · Silene Suite by V3X LLC</p>
+  <p><strong>Last updated: November 16, 2026</strong></p>
+
+  <div class="badge">Clock collects no data. None.</div>
+
+  <p>
+    Clock collects no personal data, has no accounts, and sends nothing off your device.
+    There are no analytics, no advertising, and no trackers. Clock is published by V3X LLC as
+    part of Silene Suite.
+  </p>
+
+  <h2>What's stored, and where</h2>
+  <p>
+    Clock stores your alarms, timers, world-clock cities and settings in this app's local storage on your device only. None of it is transmitted anywhere. Uninstalling the app deletes it. The world clock uses the timezone database already on your device.
+  </p>
+  <!-- OWNER FLAG: apps/clock/src/main/AndroidManifest.xml has android:allowBackup="true" and no data-extraction rules (checked 2026-11-16). This paragraph is the honest wording for the build as it is. When the clock team sets allowBackup=false like the other four apps, replace it with: "Android's cloud and device-to-device backup is turned off for this app." and re-check the Data safety answer in docs/release/clock/UPLOAD.md. -->
+  <p>
+    Android's own system backup is currently allowed for Clock. If you have Google's device backup turned on, Android (not Clock) may include Clock's alarms and settings in your device backup under your own Google account, which Google handles under Google's privacy policy. Clock itself sends nothing.
+  </p>
+
+  <h2>Network</h2>
+  <p>
+    Clock works fully offline and does not request internet access. Alarms, timers, the stopwatch and the world clock all run on the device.
+  </p>
+  <p>
+    Every feature is free. If you choose to leave an optional tip (About &gt; Donate) in the Google Play version, Google Play handles the purchase under Google's own privacy policy; we never see your payment details, and the app keeps no record of the payment. A tip unlocks nothing, and the app never asks.
+  </p>
+  <p>
+    Google's billing library, which the tip jar uses, includes a diagnostics component that would send anonymous billing diagnostics to Google. Clock has no internet permission, so Android blocks it and nothing is sent. While a tip you started is still being finished, Clock keeps a small marker on your device so it can complete the tip the next time you open it; it never records what you paid.
+  </p>
+  <p>
+    The version of Clock distributed outside Google Play (for example through F-Droid) has no tip jar and contains no Google code.
+  </p>
+
+  <h2>Permissions, in plain terms</h2>
+  <p>Clock itself asks for these:</p>
+  <ul>
+    <li><strong>Notifications</strong> — Shows the ringing alarm and timer with their Snooze/Dismiss buttons, and running-timer controls. Nothing else is ever notified.</li>
+    <li><strong>Exact alarms</strong> — This is an alarm clock: scheduling exact alarms is its core function. The system grants this automatically to alarm-clock apps so your alarm fires at the exact minute you set, even while the device sleeps.</li>
+    <li><strong>Exact alarms</strong> — Lets the app wake the phone at an exact time, so alarms go off on the minute. You can turn it off in system Settings (Alarms &amp; reminders). Requested on Android 12L and older only.</li>
+    <li><strong>Run at startup</strong> — Lets the app restore what it had scheduled, such as alarms, after the phone restarts. It reads nothing.</li>
+    <li><strong>Vibration</strong> — Lets the app vibrate the phone, for example while an alarm rings.</li>
+    <li><strong>Keep the device awake</strong> — Keeps the processor running briefly while something time-critical finishes, like a ringing alarm. It reads nothing.</li>
+    <li><strong>Full-screen alarms</strong> — Lets a ringing alarm open its full-screen dismiss surface over the lock screen so you can turn it off without unlocking.</li>
+    <li><strong>Keep working in the foreground</strong> — Lets the app keep working, with a visible notification, while you use other apps or the screen is off.</li>
+    <li><strong>Foreground work (alarms)</strong> — Lets a ringing alarm keep going until you dismiss it. It grants access to nothing.</li>
+  </ul>
+  <p>The Google Play version also has two permissions that come with Google Play billing, used only for the optional tip jar:</p>
+  <ul>
+    <li><strong>Google Play billing</strong> — Lets the optional tip jar (About &gt; Donate) ask the Google Play Store app to take a tip. Google Play handles the payment; Clock never sees your payment details.</li>
+    <li><strong>View network connections</strong> — Lets Google's billing library check whether the device is online before it talks to the Play Store app. It can't connect to anything: Clock has no internet access.</li>
+  </ul>
+  <p>A ringing alarm runs as a foreground service so the system cannot silence it before you dismiss it. Starts after reboot only to re-arm your alarms and timers; briefly keeps the device awake and vibrates only while an alarm is ringing.</p>
+  <p>Clock does not request microphone, camera, location, contacts or internet access.</p>
+
+  <h2>Children's privacy</h2>
+  <p>
+    The app is a general-audience utility and is not directed at children. It collects no
+    data from anyone, including children.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes, the updated version will be posted at this URL with a new "last
+    updated" date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy? Contact V3X LLC at
+    <a href="mailto:contact@v3x.tech">contact@v3x.tech</a>.
+  </p>
+
+  <footer>© 2026 V3X LLC. Clock is part of <a href="../index.html">Silene Suite</a>. This page may be hosted anywhere and linked from the app's Google Play listing.</footer>
+</body>
+</html>
